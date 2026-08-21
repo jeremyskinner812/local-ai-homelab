@@ -1,0 +1,21 @@
+# Secrets and local environment files
+.env
+.env.*
+*.key
+*.pem
+
+# Logs
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Do not commit local model data
+models/
+*.gguf
+
+# Optional raw/private screenshots
+screenshots/private/
